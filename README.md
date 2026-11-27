@@ -48,7 +48,7 @@ Pode abrir uma issue ou me chamar por aqui. Ainda tenho pouca coisa publicada, m
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=celstfi4l&label=Visualizações&color=88898D&labelColor=424242&style=for-the-badge" alt="Visualizações do perfil" />
+<img src="https://komarev.com/ghpvc/?username=celstfi4l&label=Visualizações&color=88898D&labelColor=424242&style=for-the-badge&v=2" alt="Visualizações do perfil" />
 
 </div>
 
